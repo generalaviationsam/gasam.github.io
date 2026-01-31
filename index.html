@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GA SAM — General Aviation Services & Maintenance</title>
+  <meta name="description" content="Mobile aircraft maintenance services: inspections, troubleshooting, minor repairs, and logbook entries." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#111a2e;
+      --text:#eef2ff;
+      --muted:#b9c2da;
+      --accent:#4da3ff;
+      --line:rgba(255,255,255,.10);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 20% 0%, rgba(77,163,255,.25), transparent 55%),
+                  radial-gradient(900px 500px at 90% 10%, rgba(120,80,255,.18), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .wrap{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+    header{
+      display:flex;gap:16px;align-items:center;justify-content:space-between;
+      padding:18px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(17,26,46,.75);
+      backdrop-filter: blur(8px);
+    }
+    .brand{display:flex;gap:14px;align-items:center}
+    .mark{
+      width:44px;height:44px;border-radius:12px;
+      border:1px solid var(--line);
+      display:grid;place-items:center;
+      background: linear-gradient(145deg, rgba(77,163,255,.18), rgba(255,255,255,.03));
+      font-weight:800;letter-spacing:.5px;
+    }
+    .brand h1{font-size:18px;margin:0}
+    .brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+    nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+    nav a{
+      text-decoration:none;
+      padding:10px 12px;border:1px solid var(--line);border-radius:12px;
+      color:var(--muted);
+    }
+    nav a:hover{border-color:rgba(77,163,255,.5);color:var(--text)}
+    .hero{
+      margin-top:18px;
+      display:grid;grid-template-columns:1.25fr .75fr;gap:18px;
+    }
+    .card{
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:rgba(17,26,46,.75);
+      padding:18px;
+    }
+    .hero h2{margin:0 0 10px;font-size:34px;line-height:1.1}
+    .hero .lead{color:var(--muted);margin:0 0 16px;font-size:15px}
+    .cta{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      padding:12px 14px;border-radius:14px;
+      border:1px solid var(--line);text-decoration:none;
+      font-weight:650;
+    }
+    .btn.primary{background:rgba(77,163,255,.18);border-color:rgba(77,163,255,.45)}
+    .btn:hover{transform:translateY(-1px)}
+    .grid{
+      margin-top:18px;
+      display:grid;grid-template-columns:repeat(3, 1fr);gap:14px;
+    }
+    h3{margin:0 0 10px}
+    ul{margin:0;padding-left:18px;color:var(--muted)}
+    .meta{color:var(--muted);font-size:14px;margin:0}
+    .divider{height:1px;background:var(--line);margin:14px 0}
+    .contact{
+      margin-top:18px;
+      display:grid;grid-template-columns:1fr 1fr;gap:14px;
+    }
+    label{display:block;color:var(--muted);font-size:13px;margin:10px 0 6px}
+    input, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:12px;
+      border:1px solid var(--line);
+      background:rgba(0,0,0,.15);
+      color:var(--text);
+      outline:none;
+    }
+    textarea{min-height:120px;resize:vertical}
+    .note{color:var(--muted);font-size:12px;margin-top:10px}
+    footer{margin-top:22px;color:var(--muted);font-size:12px;text-align:center}
+    @media (max-width: 860px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .contact{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start}
+      nav{justify-content:flex-start}
+      .hero h2{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="mark">GA</div>
+        <div>
+          <h1>GA SAM</h1>
+          <p>General Aviation Services &amp; Maintenance</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h2>Mobile aircraft maintenance you can count on.</h2>
+        <p class="lead">
+          Professional general aviation maintenance, troubleshooting, and support — focused on safety, documentation, and fast turnaround.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="tel:+14072555531">Call / Text: (407) 255-5531</a>
+          <a class="btn" href="mailto:GeneralAviationSAM@gmail.com">Email: GeneralAviationSAM@gmail.com</a>
+        </div>
+        <div class="divider"></div>
+        <p class="meta"><strong>Service area:</strong> Central Florida (mobile / on-site)</p>
+        <p class="meta"><strong>Location:</strong> 732 Del Ray Drive, Kissimmee, FL 34758</p>
+      </div>
+
+      <div class="card" id="about">
+        <h3>About</h3>
+        <p class="meta">
+          GA SAM provides dependable general aviation maintenance with clear communication and clean logbook documentation.
+        </p>
+        <div class="divider"></div>
+        <p class="meta"><strong>Hours:</strong> By appointment</p>
+        <p class="meta"><strong>Response:</strong> Same-day when available</p>
+      </div>
+    </section>
+
+    <section class="grid" id="services">
+      <div class="card">
+        <h3>Inspections</h3>
+        <ul>
+          <li>Pre-buy / preflight support</li>
+          <li>Scheduled inspection assistance</li>
+          <li>Squawk evaluation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Troubleshooting</h3>
+        <ul>
+          <li>Electrical &amp; avionics coordination</li>
+          <li>Engine &amp; airframe troubleshooting</li>
+          <li>On-site diagnostics</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Maintenance</h3>
+        <ul>
+          <li>Minor repairs &amp; servicing</li>
+          <li>Compliance / paperwork support</li>
+          <li>Logbook documentation</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="card">
+        <h3>Request service</h3>
+        <p class="meta">Send a quick message with your aircraft type, location, and what you need.</p>
+        <div class="divider"></div>
+
+        <!-- This form uses "mailto" (simple/free). For a real form, I can set up a free Formspree link. -->
+        <form action="mailto:GeneralAviationSAM@gmail.com" method="post" enctype="text/plain">
+          <label>Name</label>
+          <input name="name" placeholder="Your name" required />
+
+          <label>Phone</label>
+          <input name="phone" placeholder="(###) ###-####" />
+
+          <label>Aircraft / N-number</label>
+          <input name="aircraft" placeholder="e.g., C172 N12345" />
+
+          <label>Message</label>
+          <textarea name="message" placeholder="What do you need help with?" required></textarea>
+
+          <div style="margin-top:12px">
+            <button class="btn primary" type="submit">Send Email</button>
+          </div>
+        </form>
+        <p class="note">Tip: For a true web form (no email app needed), I can connect a free form service.</p>
+      </div>
+
+      <div class="card">
+        <h3>Quick contact</h3>
+        <p class="meta"><strong>Phone:</strong> <a href="tel:+14072555531">(407) 255-5531</a></p>
+        <p class="meta"><strong>Email:</strong> <a href="mailto:GeneralAviationSAM@gmail.com">GeneralAviationSAM@gmail.com</a></p>
+        <div class="divider"></div>
+        <p class="meta"><strong>Address:</strong><br/>732 Del Ray Drive<br/>Kissimmee, FL 34758</p>
+        <p class="note">Want online booking + invoice links? I can add buttons for Square invoices/appointments.</p>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> GA SAM — General Aviation Services &amp; Maintenance
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
